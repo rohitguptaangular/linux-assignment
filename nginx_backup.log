@@ -1,0 +1,25 @@
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+=== Nginx backup on 2025-12-28 ===
+Created file: /backups/nginx_backup_2025-12-28.tar.gz
+etc/nginx/
+etc/nginx/conf.d/
+etc/nginx/default.d/
+etc/nginx/mime.types
+etc/nginx/fastcgi.conf
+etc/nginx/fastcgi.conf.default
+etc/nginx/fastcgi_params
+etc/nginx/fastcgi_params.default
+etc/nginx/koi-utf
+etc/nginx/koi-win
+etc/nginx/mime.types.default
+etc/nginx/nginx.conf
+etc/nginx/nginx.conf.default
+etc/nginx/scgi_params
+etc/nginx/scgi_params.default
+etc/nginx/uwsgi_params
+etc/nginx/uwsgi_params.default
+etc/nginx/win-utf
+usr/share/nginx/html/
+usr/share/nginx/html/icons/
+

@@ -1,0 +1,90 @@
+==== System Metrics at 2025-12-28 05:45:01 ====
+--- uptime ---
+ 05:45:01 up 28 min,  2 users,  load average: 0.12, 0.15, 0.07
+--- top 5 CPU processes ---
+    PID    PPID CMD                         %MEM %CPU
+      1       0 /usr/lib/systemd/systemd --  1.7  0.0
+      2       0 [kthreadd]                   0.0  0.0
+      3       2 [rcu_gp]                     0.0  0.0
+      4       2 [rcu_par_gp]                 0.0  0.0
+      5       2 [slub_flushwq]               0.0  0.0
+--- memory (free -h) ---
+               total        used        free      shared  buff/cache   available
+Mem:           961Mi       163Mi       378Mi       0.0Ki       419Mi       619Mi
+Swap:             0B          0B          0B
+--- disk usage (df -h) ---
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs        4.0M     0  4.0M   0% /dev
+tmpfs           481M     0  481M   0% /dev/shm
+tmpfs           193M  460K  192M   1% /run
+/dev/xvda1      8.0G  1.6G  6.4G  21% /
+tmpfs           481M     0  481M   0% /tmp
+/dev/xvda128     10M  1.3M  8.7M  13% /boot/efi
+tmpfs            97M     0   97M   0% /run/user/1000
+--- top 5 directories in / (du -sh) ---
+456K	/run
+22M	/etc
+35M	/boot
+149M	/var
+1.3G	/usr
+
+==== System Metrics at 2025-12-28 05:50:01 ====
+--- uptime ---
+ 05:50:01 up 33 min,  2 users,  load average: 0.00, 0.05, 0.04
+--- top 5 CPU processes ---
+    PID    PPID CMD                         %MEM %CPU
+      1       0 /usr/lib/systemd/systemd --  1.7  0.0
+      2       0 [kthreadd]                   0.0  0.0
+      3       2 [rcu_gp]                     0.0  0.0
+      4       2 [rcu_par_gp]                 0.0  0.0
+      5       2 [slub_flushwq]               0.0  0.0
+--- memory (free -h) ---
+               total        used        free      shared  buff/cache   available
+Mem:           961Mi       165Mi       374Mi       0.0Ki       421Mi       616Mi
+Swap:             0B          0B          0B
+--- disk usage (df -h) ---
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs        4.0M     0  4.0M   0% /dev
+tmpfs           481M     0  481M   0% /dev/shm
+tmpfs           193M  460K  192M   1% /run
+/dev/xvda1      8.0G  1.6G  6.4G  21% /
+tmpfs           481M     0  481M   0% /tmp
+/dev/xvda128     10M  1.3M  8.7M  13% /boot/efi
+tmpfs            97M     0   97M   0% /run/user/1000
+--- top 5 directories in / (du -sh) ---
+456K	/run
+22M	/etc
+35M	/boot
+149M	/var
+1.3G	/usr
+
+==== System Metrics at 2025-12-28 05:55:01 ====
+--- uptime ---
+ 05:55:01 up 38 min,  2 users,  load average: 0.00, 0.02, 0.02
+--- top 5 CPU processes ---
+    PID    PPID CMD                         %MEM %CPU
+      1       0 /usr/lib/systemd/systemd --  1.7  0.0
+      2       0 [kthreadd]                   0.0  0.0
+      3       2 [rcu_gp]                     0.0  0.0
+      4       2 [rcu_par_gp]                 0.0  0.0
+      5       2 [slub_flushwq]               0.0  0.0
+--- memory (free -h) ---
+               total        used        free      shared  buff/cache   available
+Mem:           961Mi       165Mi       374Mi       0.0Ki       421Mi       616Mi
+Swap:             0B          0B          0B
+--- disk usage (df -h) ---
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs        4.0M     0  4.0M   0% /dev
+tmpfs           481M     0  481M   0% /dev/shm
+tmpfs           193M  460K  192M   1% /run
+/dev/xvda1      8.0G  1.6G  6.4G  21% /
+tmpfs           481M     0  481M   0% /tmp
+/dev/xvda128     10M  1.3M  8.7M  13% /boot/efi
+tmpfs            97M     0   97M   0% /run/user/1000
+--- top 5 directories in / (du -sh) ---
+456K	/run
+22M	/etc
+35M	/boot
+149M	/var
+1.3G	/usr
+
